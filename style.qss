@@ -1,0 +1,127 @@
+/* ================= GLOBAL ================= */
+QWidget {
+    background-color: #1e1e1e;
+    color: #e5e5e5;
+    font-family: "Segoe UI";
+    font-size: 11pt;
+}
+
+/* ================= TAB ================= */
+QTabWidget::pane {
+    border: 1px solid #333;
+    background: #1e1e1e;
+}
+
+QTabBar::tab {
+    background: #2a2a2a;
+    padding: 8px 16px;
+    border: 1px solid #333;
+}
+
+QTabBar::tab:selected {
+    background: #1e1e1e;
+    border-bottom: none;
+}
+
+/* ================= INPUT (BAGIAN ATAS TABEL) ================= */
+QLineEdit,
+QComboBox,
+QDateEdit,
+QDoubleSpinBox {
+    background-color: #2a2a2a;
+    border: 1px solid #444;
+    padding: 4px 6px;      /* lebih tipis */
+    min-height: 24px;      /* ⬅️ ini yang bikin turun */
+    font-size: 10pt;       /* sedikit lebih kecil biar compact */
+}
+
+
+QLineEdit:focus,
+QComboBox:focus,
+QDateEdit:focus,
+QDoubleSpinBox:focus {
+    border: 1px solid #3b82f6;
+}
+
+/* Hilangkan arrow jelek Windows */
+QComboBox::drop-down,
+QDateEdit::drop-down,
+QSpinBox::up-button,
+QSpinBox::down-button,
+QDoubleSpinBox::up-button,
+QDoubleSpinBox::down-button {
+    border: none;
+}
+
+/* ================= LABEL ================= */
+QLabel {
+    color: #d4d4d4;
+    font-weight: 600;
+}
+
+/* ================= BUTTON (FLAT, NO RADIUS) ================= */
+QPushButton {
+    background-color: #3a3a3a;
+    border: 1px solid #444;
+    padding: 10px 16px;
+    font-weight: bold;
+}
+
+/* Tambah */
+#Tombol_Tambah,
+#Bank_Tombol_Tambah {
+    background-color: #16a34a;
+    color: white;
+}
+
+/* Refresh */
+#Tombol_Refresh,
+#Bank_Tombol_Refresh {
+    background-color: #374151;
+    color: white;
+}
+
+/* Hapus */
+#Tombol_Hapus,
+#Bank_Tombol_Hapus {
+    background-color: #dc2626;
+    color: white;
+}
+
+/* ================= TABLE ================= */
+QTableWidget {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    gridline-color: #333;
+}
+
+/* Header tabel */
+QHeaderView::section {
+    background-color: #2d2d2d;
+    color: #ffffff;
+    padding: 8px;
+    border: 1px solid #333;
+    font-weight: bold;
+}
+
+/* Isi tabel */
+QTableWidget::item {
+    padding: 6px;
+}
+
+/* Zebra rows (selang-seling) */
+QTableWidget::item:!selected:alternate {
+    background-color: #252526;
+}
+
+/* Row terpilih */
+QTableWidget::item:selected {
+    background-color: #3b82f6;
+    color: white;
+}
+
+/* ================= STATUS BAR ================= */
+QStatusBar {
+    background: #1e1e1e;
+    border-top: 1px solid #333;
+}

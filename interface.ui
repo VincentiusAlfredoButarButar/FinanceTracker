@@ -1,0 +1,898 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>796</width>
+    <height>720</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Finance Tracker</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayoutMain">
+    <property name="spacing">
+     <number>8</number>
+    </property>
+    <property name="leftMargin">
+     <number>9</number>
+    </property>
+    <property name="topMargin">
+     <number>9</number>
+    </property>
+    <property name="rightMargin">
+     <number>9</number>
+    </property>
+    <property name="bottomMargin">
+     <number>9</number>
+    </property>
+    <item>
+     <widget class="QTabWidget" name="tabWidget">
+      <property name="currentIndex">
+       <number>0</number>
+      </property>
+      <widget class="QWidget" name="tabTransaksi">
+       <attribute name="title">
+        <string>Transaksi</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayoutTransaksi">
+        <item>
+         <layout class="QGridLayout" name="gridLayoutForm" columnstretch="0,0,0,0,0,0">
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <property name="horizontalSpacing">
+           <number>10</number>
+          </property>
+          <property name="verticalSpacing">
+           <number>6</number>
+          </property>
+          <item row="0" column="4">
+           <widget class="QComboBox" name="Input_Tipe">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="minimumSize">
+             <size>
+              <width>119</width>
+              <height>0</height>
+             </size>
+            </property>
+            <item>
+             <property name="text">
+              <string>Pemasukan</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Pengeluaran</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="Nama_Transaksi">
+            <property name="text">
+             <string>Nama Transaksi:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="3">
+           <widget class="QLabel" name="Jumlah">
+            <property name="text">
+             <string>Jumlah:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="4">
+           <widget class="QDoubleSpinBox" name="Input_Jumlah">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="decimals">
+             <number>2</number>
+            </property>
+            <property name="maximum">
+             <double>1000000000000.000000000000000</double>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="2">
+           <widget class="QLineEdit" name="Input_Transaksi">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="5" rowspan="3" alignment="Qt::AlignVCenter">
+           <widget class="QPushButton" name="Tombol_Tambah">
+            <property name="minimumSize">
+             <size>
+              <width>110</width>
+              <height>70</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>110</width>
+              <height>23</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>Tambah</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="3">
+           <widget class="QLabel" name="Tipe">
+            <property name="text">
+             <string>Tipe:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="2">
+           <widget class="QDateEdit" name="Input_Tanggal">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="calendarPopup">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="Deskripsi">
+            <property name="text">
+             <string>Deskripsi           :</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="Tanggal">
+            <property name="text">
+             <string>Tanggal            :</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="2">
+           <widget class="QLineEdit" name="Input_Deskripsi">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="3">
+           <widget class="QLabel" name="label">
+            <property name="text">
+             <string>Kategori:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="4">
+           <widget class="QComboBox" name="Input_Kategori">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <item>
+             <property name="text">
+              <string>Makanan &amp; Minum</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Transportasi</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Belanja Harian</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Tagihan (Listrik/Air)</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Sewa/Kost</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Kesehatan</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Pendidikan</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Hiburan</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Pulsa &amp; Internet</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Perawatan (Skincare/Pangkas)</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Donasi</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Cicilan/Hutang</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Gaji</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Bonus/THR</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Usaha/Freelance</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Lainnya</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayoutFilter">
+          <property name="spacing">
+           <number>8</number>
+          </property>
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <item>
+           <widget class="QLabel" name="Bulan">
+            <property name="text">
+             <string>Bulan:</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QComboBox" name="Input_Bulan">
+            <property name="minimumSize">
+             <size>
+              <width>85</width>
+              <height>0</height>
+             </size>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="Tipe_2">
+            <property name="text">
+             <string>Tipe:</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QComboBox" name="Input_Tipe_2">
+            <property name="minimumSize">
+             <size>
+              <width>85</width>
+              <height>0</height>
+             </size>
+            </property>
+            <item>
+             <property name="text">
+              <string>Pemasukan</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Pengeluaran</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item>
+           <spacer name="horizontalSpacerFilter">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="Tombol_Refresh">
+            <property name="minimumSize">
+             <size>
+              <width>110</width>
+              <height>0</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>Refresh</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="tableWidget">
+          <property name="editTriggers">
+           <set>QAbstractItemView::NoEditTriggers</set>
+          </property>
+          <property name="alternatingRowColors">
+           <bool>true</bool>
+          </property>
+          <property name="selectionBehavior">
+           <enum>QAbstractItemView::SelectRows</enum>
+          </property>
+          <attribute name="horizontalHeaderVisible">
+           <bool>true</bool>
+          </attribute>
+          <attribute name="horizontalHeaderCascadingSectionResizes">
+           <bool>false</bool>
+          </attribute>
+          <attribute name="horizontalHeaderDefaultSectionSize">
+           <number>126</number>
+          </attribute>
+          <column>
+           <property name="text">
+            <string>Tanggal</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Tipe</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Kategori</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Nama Transaksi</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Deskripsi</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Jumlah</string>
+           </property>
+          </column>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayoutActions">
+          <property name="spacing">
+           <number>8</number>
+          </property>
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <item>
+           <spacer name="horizontalSpacerActions">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="Tombol_Edit">
+            <property name="text">
+             <string>Edit Terpilih</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="Tombol_Hapus">
+            <property name="text">
+             <string>Hapus Terpilih</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="tabBank">
+       <attribute name="title">
+        <string>Bank</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayoutBank">
+        <item>
+         <layout class="QGridLayout" name="Bank_gridLayoutForm" columnstretch="0,0,0,0,0,0">
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <property name="horizontalSpacing">
+           <number>10</number>
+          </property>
+          <property name="verticalSpacing">
+           <number>6</number>
+          </property>
+          <item row="3" column="4">
+           <widget class="QLineEdit" name="Bank_Input_Deskripsi">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="2">
+           <widget class="QLineEdit" name="Bank_Input_Transaksi">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="3">
+           <widget class="QLabel" name="Bank_lblDeskripsi">
+            <property name="text">
+             <string>Deskripsi:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="3">
+           <widget class="QLabel" name="Bank_lblJenis">
+            <property name="text">
+             <string>Jenis:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="4">
+           <widget class="QComboBox" name="Bank_Input_Jenis">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <item>
+             <property name="text">
+              <string>Pemasukan</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Pengeluaran</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="Bank_lblDari">
+            <property name="text">
+             <string>Dari:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="3">
+           <widget class="QLabel" name="Bank_lblKe">
+            <property name="text">
+             <string>Ke:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="0">
+           <widget class="QLabel" name="Bank_lblTanggal">
+            <property name="text">
+             <string>Tanggal:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="2">
+           <widget class="QDateEdit" name="Bank_Input_Tanggal">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="calendarPopup">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="4">
+           <widget class="QDoubleSpinBox" name="Bank_Input_Jumlah">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="decimals">
+             <number>2</number>
+            </property>
+            <property name="maximum">
+             <double>1000000000000.000000000000000</double>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="Bank_lblTransaksi">
+            <property name="text">
+             <string>Transaksi:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="Bank_lblKategori">
+            <property name="text">
+             <string>Kategori:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="2">
+           <widget class="QComboBox" name="Bank_Input_Kategori">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <item>
+             <property name="text">
+              <string>Transfer</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Tarik Tunai</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Top Up E-Wallet</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Belanja Online</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Setor Tunai</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Pajak</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Lainnya</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item row="2" column="3">
+           <widget class="QLabel" name="Bank_lblJumlah">
+            <property name="text">
+             <string>Jumlah:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="5" rowspan="3" alignment="Qt::AlignVCenter">
+           <widget class="QPushButton" name="Bank_Tombol_Tambah">
+            <property name="minimumSize">
+             <size>
+              <width>110</width>
+              <height>70</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>110</width>
+              <height>23</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>Tambah</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="2">
+           <widget class="QLineEdit" name="Bank_Input_Dari"/>
+          </item>
+          <item row="1" column="4">
+           <widget class="QLineEdit" name="Bank_Input_Dari_2"/>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="Bank_horizontalLayoutFilter">
+          <property name="spacing">
+           <number>8</number>
+          </property>
+          <item>
+           <widget class="QLabel" name="Bank_lblBulan">
+            <property name="text">
+             <string>Bulan:</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QComboBox" name="Bank_Filter_Bulan">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="minimumSize">
+             <size>
+              <width>85</width>
+              <height>0</height>
+             </size>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="Bank_lblFilterJenis">
+            <property name="text">
+             <string>Jenis:</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QComboBox" name="Bank_Filter_Jenis">
+            <property name="minimumSize">
+             <size>
+              <width>110</width>
+              <height>0</height>
+             </size>
+            </property>
+            <item>
+             <property name="text">
+              <string>Pemasukan</string>
+             </property>
+            </item>
+            <item>
+             <property name="text">
+              <string>Pengeluaran</string>
+             </property>
+            </item>
+           </widget>
+          </item>
+          <item>
+           <spacer name="Bank_horizontalSpacerFilter">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="Bank_Tombol_Refresh">
+            <property name="minimumSize">
+             <size>
+              <width>110</width>
+              <height>0</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>Refresh</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="Bank_tableWidget">
+          <property name="editTriggers">
+           <set>QAbstractItemView::NoEditTriggers</set>
+          </property>
+          <property name="alternatingRowColors">
+           <bool>true</bool>
+          </property>
+          <property name="selectionBehavior">
+           <enum>QAbstractItemView::SelectRows</enum>
+          </property>
+          <property name="columnCount">
+           <number>8</number>
+          </property>
+          <attribute name="horizontalHeaderDefaultSectionSize">
+           <number>94</number>
+          </attribute>
+          <column>
+           <property name="text">
+            <string>Tanggal</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Jenis</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Dari</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Ke</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Kategori</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Transaksi</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Deskripsi</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Jumlah</string>
+           </property>
+          </column>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="Bank_horizontalLayoutActions">
+          <property name="spacing">
+           <number>8</number>
+          </property>
+          <item>
+           <spacer name="Bank_horizontalSpacerActions">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>40</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="Bank_Tombol_Edit">
+            <property name="text">
+             <string>Edit Terpilih</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="Bank_Tombol_Hapus">
+            <property name="text">
+             <string>Hapus Terpilih</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>796</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

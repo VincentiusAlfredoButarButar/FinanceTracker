@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# virtualenv
+.venv/
+venv/
+
+# build/packaging
+dist/
+build/
+*.spec
+
+# database & logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
